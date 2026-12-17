@@ -72,6 +72,15 @@ thead th {
   border-bottom: 2px solid var(--acento);
 }
 
+/* Mantener fija la primera columna del encabezado */
+thead tr:first-child th:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background-color: var(--tinta);
+  color: var(--fondo);
+}
+
 thead th[colspan] {
   text-align: center;
 }
